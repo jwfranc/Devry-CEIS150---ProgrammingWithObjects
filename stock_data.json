@@ -1,0 +1,22 @@
+{
+    "Stock": [
+        {
+            "symbol": "XOM",
+            "name": "EXXONMOBIL",
+            "shares": 10.0,
+            "DataList": []
+        },
+        {
+            "symbol": "DIS",
+            "name": "DISNEY",
+            "shares": 5.0,
+            "DataList": []
+        },
+        {
+            "symbol": "CGC",
+            "name": "CANOPY GROWTH",
+            "shares": 15.0,
+            "DataList": []
+        }
+    ]
+}
